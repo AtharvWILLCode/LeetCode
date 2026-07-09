@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/AtharvWILLCode/LeetCode/tree/master/0735-asteroid-collision) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/AtharvWILLCode/LeetCode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Math
 |  |
 | ------- |
