@@ -10,12 +10,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0394-decode-string](https://github.com/AtharvWILLCode/LeetCode/tree/master/0394-decode-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/AtharvWILLCode/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/AtharvWILLCode/LeetCode/tree/master/1768-merge-strings-alternately) |
 | [2390-removing-stars-from-a-string](https://github.com/AtharvWILLCode/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 ## Stack
 |  |
 | ------- |
+| [0394-decode-string](https://github.com/AtharvWILLCode/LeetCode/tree/master/0394-decode-string) |
 | [0735-asteroid-collision](https://github.com/AtharvWILLCode/LeetCode/tree/master/0735-asteroid-collision) |
 | [2390-removing-stars-from-a-string](https://github.com/AtharvWILLCode/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 ## Simulation
@@ -32,4 +34,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/AtharvWILLCode/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
+## Recursion
+|  |
+| ------- |
+| [0394-decode-string](https://github.com/AtharvWILLCode/LeetCode/tree/master/0394-decode-string) |
 <!---LeetCode Topics End-->
