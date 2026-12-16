@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/AtharvWILLCode/LeetCode/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/AtharvWILLCode/LeetCode/tree/master/0735-asteroid-collision) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/AtharvWILLCode/LeetCode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Math
@@ -70,4 +71,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/AtharvWILLCode/LeetCode/tree/master/0409-longest-palindrome) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/AtharvWILLCode/LeetCode/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
