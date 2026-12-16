@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/AtharvWILLCode/LeetCode/tree/master/0383-ransom-note) |
 | [0394-decode-string](https://github.com/AtharvWILLCode/LeetCode/tree/master/0394-decode-string) |
 | [0409-longest-palindrome](https://github.com/AtharvWILLCode/LeetCode/tree/master/0409-longest-palindrome) |
 | [0649-dota2-senate](https://github.com/AtharvWILLCode/LeetCode/tree/master/0649-dota2-senate) |
@@ -70,9 +71,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/AtharvWILLCode/LeetCode/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/AtharvWILLCode/LeetCode/tree/master/0409-longest-palindrome) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/AtharvWILLCode/LeetCode/tree/master/0724-find-pivot-index) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/AtharvWILLCode/LeetCode/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
